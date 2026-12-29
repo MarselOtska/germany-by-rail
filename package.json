@@ -1,0 +1,20 @@
+{
+  "name": "germany-by-rail",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node check.cjs",
+    "start": "python3 -m http.server 8080"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^6.0.1",
+    "@fontsource/dm-sans": "^6.0.1",
+    "gsap": "^3.13.0",
+    "playwright": "^1.66.1"
+  }
+}
