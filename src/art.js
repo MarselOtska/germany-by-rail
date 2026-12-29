@@ -33,6 +33,7 @@ export function art(land,woods){
  function landmark(n,col){
  const x=W*.76,y=565,s=mobile?.58:1
  c.save();c.translate(x,y);c.scale(s,s)
+ rect(col,-560,-5,1150,265)
  for(let i=0;i<62;i++){let a=rnd()*1100-550,h=24+rnd()*91;rect(col,a,-h,38,h+18);path(col,a,-h,a+19,-h-12,a+38,-h)}
  if(n===1){
  rect(col,108,-412,4,375);path(col,96,-45,110,-370,124,-45);oval(col,110,-293,28);rect(col,78,-294,64,4)
@@ -63,7 +64,7 @@ export function art(land,woods){
  path('#fff6de42',x,y,x+w*.27,y-4,x+w*.37,y-3,x+w*.54,y-10,x+w*.72,y-4,x+w,y)
  }
  for(let i=0;i<9;i++){
- let x=W*.59+rnd()*W*.14,y=(mobile?320:114)+rnd()*86,w=6+rnd()*12
+ let x=W*(mobile?.47:.59)+rnd()*W*(mobile?.31:.14),y=(mobile?318:114)+rnd()*(mobile?63:86),w=(6+rnd()*12)*(mobile?.61:1)
  path(n===3?'#ffe9cb':'#254350',x-w,y-5,x-w*.4,y-4,x,y,x+w*.35,y-6,x+w,y-8,x+w*.41,y-4,x,y+3)
  }
  const offset=mobile?124:0
