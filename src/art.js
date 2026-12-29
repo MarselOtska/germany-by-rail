@@ -63,10 +63,8 @@ export function art(land,woods){
  let x=rnd()*(W+360)-180,y=64+rnd()*390,w=35+rnd()*230
  path('#fff6de42',x,y,x+w*.27,y-4,x+w*.37,y-3,x+w*.54,y-10,x+w*.72,y-4,x+w,y)
  }
- for(let i=0;i<9;i++){
- let x=W*(mobile?.47:.59)+rnd()*W*(mobile?.31:.14),y=(mobile?318:114)+rnd()*(mobile?63:86),w=(6+rnd()*12)*(mobile?.61:1)
- path(n===3?'#ffe9cb':'#254350',x-w,y-5,x-w*.4,y-4,x,y,x+w*.35,y-6,x+w,y-8,x+w*.41,y-4,x,y+3)
- }
+ // Keep the landscape seed independent of the animated flock.
+ for(let i=0;i<27;i++)rnd()
  const offset=mobile?124:0
  if([0,5,6].includes(n)){
  for(let [x,y,w] of [[.28,477,.27],[.48,418,.22],[.61,354,.24],[.73,398,.21],[.92,228,.26],[1.08,300,.24]])mountain(x*W,y+offset,w*W,far,true)

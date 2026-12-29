@@ -32,3 +32,16 @@ body[data-stop="1"] main:not(.inside) header{color:#102f35;text-shadow:0 0 3px #
 body[data-stop="1"] main:not(.inside) header:before{content:'';position:absolute;inset:-6vh -6vw -3vh;background:linear-gradient(#ffecd5ba,transparent);z-index:-1}
 @media(prefers-reduced-motion:no-preference){#next svg{animation:move 2s ease-in-out infinite}@keyframes move{50%{transform:translateY(4px)}}}
 header{isolation:isolate}body[data-stop="1"] main:not(.inside) header:before{background:linear-gradient(#f9eedae0,#f9eeda80 58%,transparent)}
+#skip{position:absolute;bottom:5%;right:5%;padding:11px 18px;border:1px solid #fff8;border-radius:32px;background:#082732dc;color:#fff4d9;font-size:14px}
+#skip[hidden],.opening footer,.opening header{display:none}
+#mist{position:absolute;inset:43% -25% 19%;background:radial-gradient(ellipse at 42% 52%,#fff5cd50,transparent 55%);animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(21%)}}
+body[data-stop="4"] #weather{z-index:1;mask-image:linear-gradient(transparent 25%,black 58%)}body[data-stop="4"] #glass,article,header,footer{z-index:2}#tunnel,#skip{z-index:3}.inside header,.inside footer{z-index:4}#card{z-index:5}
+#route{color:#ffefcf;background:#122e3c}#route h2{margin-bottom:10px}.board-title{letter-spacing:.13em;text-transform:uppercase;font-size:11px;margin:0 0 20px;color:#edc576}
+#route section button{font:500 16px ui-monospace,monospace;border-top:1px solid #57717e;background:linear-gradient(#173948 49%,#09232e 50%,#183543 53%);padding:14px 12px}
+#route section button i{background:#122e3c}#route section button i:after{left:17px;background:#a0b7bc}#route section button[aria-current=true]{color:#ffce6d}#route section button[aria-current=true] i{background:currentColor}
+@media(prefers-reduced-motion:reduce){#mist{animation:none}}
+#replay{margin-top:14px;color:#ffce6d;font-size:14px}#replay[hidden]{display:none}
+@media(max-height:700px){#route{padding:22px}#route section button{padding-block:10px}#route h2{font-size:36px}#route small{margin-top:8px}}
+#route time{margin-left:auto;color:#ffce6d;letter-spacing:.03em}#route section button{font-size:clamp(12px,3.8vw,16px);gap:10px}
+@media(max-width:370px){#route{padding:18px}#route section button{font-size:12px}}

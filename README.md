@@ -2,9 +2,11 @@
 
 [Ride the live demo](https://marselotska.github.io/germany-by-rail/) · [Download the standalone HTML](https://raw.githubusercontent.com/MarselOtska/germany-by-rail/main/Germany-by-Rail.html)
 
-A scroll-driven railway journey from Berlin through Cologne, Frankfurt and the Black Forest to the Bavarian Alps. Open your ticket, jump to a destination with Route, or scroll through the tunnels. Sound is optional. At the terminus, save a PNG postcard.
+A scroll-driven railway journey from Berlin through Cologne, Frankfurt and the Black Forest to the Bavarian Alps. The opening tracks from the headlight to the windows before pulling back over the viaduct. Scroll, press Escape or use Skip intro to jump straight to the journey. Replay the opening from Route. Reduced motion skips the camera sequence and freezes ambient effects.
 
-This independent concept is unaffiliated with Deutsche Bahn. The route and scenery are illustrative. Inspired by [Vande Bharat at Mumbai CSMT](https://swagatux.github.io/vande-bharat-csmt/).
+Open your ticket, jump to a destination with Route, or scroll through the tunnels. Sound is optional. At the terminus, save a PNG postcard.
+
+This independent concept is unaffiliated with Deutsche Bahn. The timetable, route and scenery are illustrative. Inspired by [Vande Bharat at Mumbai CSMT](https://swagatux.github.io/vande-bharat-csmt/).
 
 ## Local development
 

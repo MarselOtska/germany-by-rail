@@ -29,8 +29,24 @@ export function livery(){
  fill('#fffbd4','M-1.44 0H-1.26V.056H-1.44Z')
  fill('#25343b','M.83 1.06Q1.22 .92 1.69 .93Q1.88 .93 1.82 1.13Q1.78 1.25 1.60 1.26L1.16 1.19Z')
  fill('#647b85','M1.10 1.05Q1.48 .96 1.72 1.00L1.61 1.07Z')
- fill('#fffada','M1.27 1.09L1.52 1.04L1.50 1.18L1.34 1.15ZM1.58 1.04L1.77 1.01L1.72 1.18L1.57 1.19Z')
+ const lenses='M1.24 1.09Q1.32 1.045 1.52 1.04L1.50 1.18Q1.37 1.17 1.32 1.145ZM1.58 1.04L1.74 1.012Q1.81 1.09 1.71 1.175L1.57 1.19Z'
+ line('#0a1823',.035,lenses)
+ line('#9baeb3',.013,lenses)
+ fill(gradient(1.02,1.18,['#263841','#83959d','#4b5a65','#19252a']),lenses)
+ line('#b6c4ca',.007,'M1.16 1.16Q1.67 1.32 1.77 1.20')
+ line('#fcfaf2',.005,'M1.02 1.026Q1.35 .942 1.67 .95')
+ const leds=document.createElement('canvas')
+ leds.width=2048;leds.height=512
+ const glow=leds.getContext('2d')
+ glow.scale(2048/14.19,512/3);glow.translate(12,0)
+ glow.shadowColor='#ffe7ac';glow.shadowBlur=2;glow.fillStyle='#ffecd1'
+ for(const [x,y] of [[1.36,1.11],[1.45,1.105],[1.61,1.11],[1.69,1.10]]){
+   glow.beginPath();glow.ellipse(x,y,.022,.030,0,0,Math.PI*2);glow.fill()
+   c.fillStyle='#19282f';c.beginPath();c.ellipse(x,y,.036,.055,0,0,Math.PI*2);c.fill()
+   c.strokeStyle='#c2d4d7';c.lineWidth=.004;c.stroke()
+   c.fillStyle='#fff5cd';c.beginPath();c.ellipse(x,y,.022,.031,0,0,Math.PI*2);c.fill()
+ }
  line('#849197',.012,'M1.07 1.45Q1.91 1.36 2.19 1.25M1.07 1.45L1.14 1.57M1.15 1.79Q1.17 2.05 1.42 2.22L1.89 2.31')
  line('#afbabd',.014,'M-2.27 .78V1.72M-2.27 1.96V2.18M-2.27 .78L-1.99 .62H-1.16')
- return canvas
+ return {canvas,leds}
 }
