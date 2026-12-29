@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "node check.cjs",
-    "start": "python3 -m http.server 8080"
+    "start": "python3 -m http.server 8080",
+    "build": "esbuild src/main.js --bundle --minify --outfile=assets/journey.js && node build.cjs"
   },
   "keywords": [],
   "author": "",
@@ -15,6 +16,10 @@
     "@fontsource/barlow-condensed": "^6.0.1",
     "@fontsource/dm-sans": "^6.0.1",
     "gsap": "^3.13.0",
-    "playwright": "^1.66.1"
+    "playwright": "^1.66.1",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
   }
 }
